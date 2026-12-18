@@ -25,3 +25,8 @@ GitHub Pages 무료 샘플·소개 페이지입니다.
 ## 라이선스
 
 © 2026 Mellow Leaf Press. 무료 샘플 도안은 구매 전 확인용으로 공개한 것입니다.
+
+## 배포
+
+- GitHub Pages는 `gh-pages` 브랜치에서 자동 배포됩니다 (`source: gh-pages`, `main`과 동일 내용).
+- 내용을 고칠 때는 `main`과 `gh-pages` 두 브랜치 모두에 push해 주세요. (GitHub Pages는 `gh-pages` 브랜치 push 시 자동 활성화·재빌드됩니다.)
