@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In the Greenhouse: 시니어 대판 컬러링북 — 무료 샘플 | Mellow Leaf Press</title>
+<meta name="description" content="In the Greenhouse: Large Print Coloring Book for Seniors — 온실과 정원 52장면을 굵은 선으로 담은 시니어용 대판 컬러링북. 결제 없이 무료 샘플 도안 2장을 보고, 저장하고, A4로 인쇄해 바로 색칠해 보세요. Mellow Leaf Press.">
+<meta name="theme-color" content="#33503c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="In the Greenhouse: 시니어 대판 컬러링북 — 무료 샘플">
+<meta property="og:description" content="온실과 정원 52장면을 굵은 선으로 담은 시니어용 대판 컬러링북. 무료 샘플 도안 2장을 결제 없이 바로 인쇄해 색칠해 보세요.">
+<meta property="og:url" content="https://rangrange.github.io/in-the-greenhouse/">
+<meta property="og:image" content="https://rangrange.github.io/in-the-greenhouse/assets/cover.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2333503c'/%3E%3Cpath d='M32 51c-12-4-19-14-19-27 13 0 23 7 27 19-4 2-6 5-8 8z' fill='%23f7f0df'/%3E%3Cpath d='M32 51c2-10 8-18 19-23-2 11-8 19-19 23z' fill='%23c49a52'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fbf6ea;
+    --cream-deep:#f4ead4;
+    --card:#fffdf7;
+    --ink:#2c3327;
+    --ink-soft:#4d5547;
+    --green:#33503c;
+    --green-deep:#243b2c;
+    --sage:#7e9b7a;
+    --sage-soft:#dfe8d8;
+    --terracotta:#b5663f;
+    --terracotta-deep:#9a5230;
+    --gold:#c49a52;
+    --line:#e2d6bd;
+    --shadow:0 18px 40px -18px rgba(44,51,39,.35);
+  }
+  *{box-sizing:border-box}
+  html{font-size:20px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",sans-serif;
+    font-size:1rem;
+    line-height:1.8;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--green-deep)}
+  h1,h2,h3,.serif{font-family:"Noto Serif KR",Georgia,"Batang",serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:var(--green);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+
+  /* ---------- top bar ---------- */
+  .topbar{background:var(--green);color:#f6f1e2;font-size:.8rem;letter-spacing:.02em}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+  .topbar strong{color:#f3d9a4;font-weight:700}
+  .topbar .dot{opacity:.55;margin:0 8px}
+
+  /* ---------- hero ---------- */
+  header.hero{position:relative;overflow:hidden;padding:56px 0 64px}
+  header.hero::before{
+    content:"";position:absolute;inset:auto -140px -220px auto;width:560px;height:560px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,rgba(126,155,122,.35),rgba(126,155,122,0) 68%);pointer-events:none;
+  }
+  header.hero::after{
+    content:"";position:absolute;left:-160px;top:-180px;width:460px;height:460px;border-radius:50%;
+    background:radial-gradient(circle at 60% 60%,rgba(196,154,82,.22),rgba(196,154,82,0) 70%);pointer-events:none;
+  }
+  .hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
+  .cover-frame{position:relative;max-width:420px;margin:0 auto;width:100%}
+  .cover-frame::before{
+    content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:20px;background:var(--sage-soft);
+    transform:rotate(2.2deg);z-index:0;
+  }
+  .cover-frame img{
+    position:relative;z-index:1;border-radius:14px;box-shadow:var(--shadow);
+    border:1px solid rgba(44,51,39,.12);width:100%;
+  }
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--terracotta);
+    text-transform:uppercase;margin:0 0 14px;padding:6px 14px;border:1.5px solid rgba(181,102,63,.45);border-radius:999px;background:rgba(255,253,247,.6);
+  }
+  h1.big{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.12;margin:0 0 14px;color:var(--green-deep);letter-spacing:-.02em}
+  .kr-title{font-family:"Noto Serif KR",serif;font-size:clamp(1.35rem,2.6vw,1.85rem);font-weight:700;color:var(--ink);margin:0 0 18px;line-height:1.45}
+  .lead{font-size:1.08rem;color:var(--ink-soft);margin:0 0 26px;max-width:36em}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+  .badges li{
+    background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 18px;
+    font-size:.86rem;font-weight:700;color:var(--green-deep);display:flex;align-items:center;gap:8px;
+  }
+  .badges b{color:var(--terracotta-deep);font-weight:900}
+  .btn-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:58px;padding:12px 28px;border-radius:999px;border:2px solid transparent;
+    font-family:inherit;font-size:1rem;font-weight:700;line-height:1.35;text-decoration:none;cursor:pointer;
+    transition:transform .12s ease, box-shadow .12s ease, background-color .12s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:active{transform:translateY(0)}
+  .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+  .btn-primary{background:var(--green);color:#fffdf5;box-shadow:0 10px 22px -12px rgba(36,59,44,.7)}
+  .btn-primary:hover{background:var(--green-deep)}
+  .btn-terracotta{background:var(--terracotta);color:#fff9f0;box-shadow:0 10px 22px -12px rgba(154,82,48,.75)}
+  .btn-terracotta:hover{background:var(--terracotta-deep)}
+  .btn-outline{background:var(--card);color:var(--green-deep);border-color:var(--green)}
+  .btn-outline:hover{background:var(--sage-soft)}
+  .btn svg{flex:0 0 auto}
+  .hero-note{margin:18px 0 0;font-size:.8rem;color:var(--ink-soft)}
+
+  /* ---------- section basics ---------- */
+  section{padding:64px 0}
+  .section-head{max-width:44em;margin:0 auto 40px;text-align:center}
+  .kicker{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--terracotta);text-transform:uppercase;margin:0 0 10px}
+  h2{font-size:clamp(1.75rem,3.6vw,2.5rem);line-height:1.3;margin:0 0 14px;color:var(--green-deep)}
+  .section-head p{margin:0;color:var(--ink-soft)}
+
+  /* ---------- features ---------- */
+  .features{background:var(--cream-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .feature{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;
+    box-shadow:0 10px 24px -20px rgba(44,51,39,.4);
+  }
+  .feature .num{font-family:"Noto Serif KR",serif;font-size:2.1rem;font-weight:900;color:var(--terracotta);line-height:1.1;margin:0 0 4px}
+  .feature h3{font-size:1.12rem;margin:0 0 8px;color:var(--green-deep);line-height:1.45}
+  .feature p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.75}
+
+  /* ---------- samples ---------- */
+  #samples .section-head{margin-bottom:22px}
+  .sample-note{
+    max-width:46em;margin:0 auto 44px;text-align:center;font-size:.92rem;color:var(--ink-soft);
+    background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:14px 22px;
+  }
+  .sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+  .sample-card{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;
+    box-shadow:0 16px 36px -26px rgba(44,51,39,.45);display:flex;flex-direction:column;gap:18px;
+  }
+  .sample-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .sample-badge{
+    display:inline-flex;align-items:center;gap:8px;background:var(--terracotta);color:#fff9f0;
+    font-size:.78rem;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:5px 14px;
+  }
+  .sample-top .en{font-size:.8rem;color:var(--ink-soft);letter-spacing:.03em}
+  .sample-card h3{margin:0;font-size:1.4rem;line-height:1.4;color:var(--green-deep)}
+  .sample-card h3 small{display:block;font-family:"Noto Sans KR",sans-serif;font-size:.86rem;font-weight:400;color:var(--ink-soft);margin-top:4px}
+  .sheet{
+    border:1.5px solid var(--line);border-radius:14px;background:#fff;padding:10px;position:relative;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);
+  }
+  .sheet img{width:100%;border-radius:8px}
+  .sheet a{display:block;cursor:zoom-in}
+  .sample-desc{margin:0;font-size:.95rem;color:var(--ink-soft)}
+  .sample-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+  .sample-actions .btn{flex:1 1 160px;min-height:56px;font-size:.95rem;padding:10px 18px}
+  .sample-actions .btn svg{flex:0 0 auto}
+  .pdf-band{
+    margin-top:40px;background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%);
+    color:#f8f2e2;border-radius:22px;padding:32px 36px;
+    display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  }
+  .pdf-band h3{font-family:"Noto Serif KR",serif;font-size:1.35rem;margin:0 0 6px;color:#fff}
+  .pdf-band p{margin:0;font-size:.9rem;color:#e4ead9}
+  .pdf-band .btn{background:#f6ecd6;color:var(--green-deep);box-shadow:0 12px 24px -14px rgba(0,0,0,.5)}
+  .pdf-band .btn:hover{background:#fff}
+  .print-tip{margin:16px 0 0;font-size:.82rem;color:var(--ink-soft);text-align:center}
+
+  /* ---------- amazon ---------- */
+  .buy{background:var(--cream-deep);border-top:1px solid var(--line)}
+  .buy-box{
+    background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px;
+    display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;box-shadow:var(--shadow);
+  }
+  .buy-box h2{margin-bottom:12px}
+  .buy-box p{margin:0 0 20px;color:var(--ink-soft);max-width:38em}
+  .spec{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 26px;font-size:.9rem}
+  .spec li{display:flex;gap:8px;color:var(--ink-soft)}
+  .spec li::before{content:"🌿";font-size:.8em;line-height:1.8}
+  .buy-cta{display:flex;flex-direction:column;align-items:stretch;gap:10px;min-width:290px}
+  .buy-cta .btn{min-height:64px;padding:14px 30px;font-size:1.05rem}
+  .price{text-align:center;font-size:.85rem;color:var(--ink-soft);margin:0}
+  .price b{font-size:1.15rem;color:var(--terracotta-deep)}
+  .amazon-note{text-align:center;font-size:.78rem;color:var(--ink-soft);margin:14px 0 0}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--green-deep);color:#dfe6d5;padding:44px 0 52px;font-size:.85rem}
+  footer .brand{font-family:"Noto Serif KR",serif;font-size:1.15rem;color:#fff;margin:0 0 6px}
+  footer p{margin:0 0 8px;line-height:1.75}
+  footer .fine{color:#b9c5ae;font-size:.78rem}
+
+  /* ---------- print-only area ---------- */
+  #printArea{display:none}
+  .print-body{position:relative}
+
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:44px}
+    .cover-frame{max-width:340px}
+    .hero-text{text-align:center}
+    .lead{margin-left:auto;margin-right:auto}
+    .badges,.btn-row{justify-content:center}
+    .feature-grid{grid-template-columns:repeat(2,1fr)}
+    .buy-box{grid-template-columns:1fr;padding:30px}
+    .buy-cta{min-width:0}
+  }
+  @media (max-width:640px){
+    html{font-size:18px}
+    .wrap{padding:0 18px}
+    header.hero{padding:36px 0 44px}
+    section{padding:48px 0}
+    .feature-grid{grid-template-columns:1fr}
+    .sample-grid{grid-template-columns:1fr;gap:24px}
+    .sample-card{padding:18px}
+    .sample-actions .btn{flex:1 1 100%}
+    .btn-row .btn{flex:1 1 100%}
+    .pdf-band{padding:26px 22px}
+    .pdf-band .btn{width:100%}
+    .spec{grid-template-columns:1fr}
+    .buy-box{padding:24px 20px}
+  }
+
+  /* ---------- print: only the chosen design on A4 ---------- */
+  @media print{
+    @page{size:A4 portrait;margin:12mm}
+    html,body{background:#fff !important}
+    body.printing > *:not(#printArea){display:none !important}
+    body.printing #printArea{
+      display:block !important;width:100%;text-align:center;
+    }
+    body.printing #printArea img{
+      width:186mm;max-width:100%;height:auto;max-height:272mm;margin:0 auto;
+    }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>무료 샘플 공개</strong><span class="dot">·</span>결제 없이 도안 2장을 먼저 색칠해 보세요</span>
+    <span>Mellow Leaf Press<span class="dot">·</span>The Quiet Series, Book 2</span>
+  </div>
+</div>
+
+<main id="main">
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="cover-frame">
+        <img src="assets/cover.jpg" width="900" height="1174" alt="In the Greenhouse: Large Print Coloring Book for Seniors 책 표지 — 온실 문과 정원 그림">
+      </div>
+      <div class="hero-text">
+        <p class="eyebrow">Large Print Coloring Book for Seniors</p>
+        <h1 class="big">In the Greenhouse</h1>
+        <p class="kr-title">시니어 대판 컬러링북 — 온실과 정원, 52장면</p>
+        <p class="lead">온실 문을 열고 들어서는 아침부터 등불이 켜진 밤의 온실까지. 52개의 큰 그림을 한 장에 하나씩 담았습니다. 약 4pt의 굵고 균일한 선, 넉넉한 8.5×11인치 판형, 뒷면이 비치지 않는 단면 인쇄로 시니어의 눈과 손에 맞췄습니다.</p>
+        <ul class="badges">
+          <li><b>52</b>가지 온실·식물 도안</li>
+          <li><b>8.5 × 11</b> in 대판</li>
+          <li><b>약 4pt</b> 굵은 선</li>
+          <li><b>1</b>장에 그림 <b>1</b>개</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#samples">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14"/><path d="m6 11 6 6 6-6"/></svg>
+            무료 샘플 도안 보기
+          </a>
+          <a class="btn btn-outline" href="assets/in-the-greenhouse-free-sample.pdf" download>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            무료 샘플 PDF (2장)
+          </a>
+          <a class="btn btn-terracotta" href="https://www.amazon.com/dp/B0HWPRT2RZ" target="_blank" rel="noopener">
+            Amazon 종이책 보기 · $9.99
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+          </a>
+        </div>
+        <p class="hero-note">Amazon US 페이퍼백 · 108쪽 · Mellow Leaf Press · The Quiet Series 2권</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="features" aria-labelledby="feat-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Why this book is easy on the eyes</p>
+        <h2 id="feat-title">큰 그림, 굵은 선, 한 장에 하나씩</h2>
+        <p>색칠을 오래 앉아 하기 어려운 분들도 부담 없이 한 장씩 완성할 수 있도록 만들었습니다.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <p class="num">8.5×11</p>
+          <h3>넉넉한 대판 판형</h3>
+          <p>미국 Letter 크기(216×279mm)의 큰 종이에 그려, 손이 편하고 색칠할 공간이 큼직합니다.</p>
+        </div>
+        <div class="feature">
+          <p class="num">52</p>
+          <h3>온실·식물 도안 52종</h3>
+          <p>화분, 고사리, 온실 창문, 물뿌리개, 정원 문, 달빛 아래 온실까지 — 겹치는 그림 없이 52가지 장면.</p>
+        </div>
+        <div class="feature">
+          <p class="num">4pt</p>
+          <h3>시니어 눈높이 굵은 선</h3>
+          <p>약 4pt의 굵고 균일한 외곽선. 그늘·빗금·잔가시 없이 큰 도형으로만 그려 선 밖으로 나가기 어렵습니다.</p>
+        </div>
+        <div class="feature">
+          <p class="num">1×</p>
+          <h3>단면 인쇄로 번짐 방지</h3>
+          <p>한 장에 그림 하나. 뒷면은 백지라 마커나 겔펜으로 색칠해도 다음 그림에 비치지 않습니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples" aria-labelledby="samples-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Free sample pages</p>
+        <h2 id="samples-title">결제 없이 바로 체험하는 무료 샘플 도안 2장</h2>
+        <p>책 안에 실제로 들어 있는 도안 두 장을 그대로 공개합니다.</p>
+      </div>
+      <p class="sample-note">구매 전에 선의 굵기와 그림 크기를 직접 확인해 보실 수 있도록 준비했습니다. 화면에서 감상하거나, 이미지로 저장하거나, A4 용지에 인쇄해 바로 색칠해 보세요.</p>
+
+      <div class="sample-grid">
+        <article class="sample-card" aria-labelledby="s1-title">
+          <div class="sample-top">
+            <span class="sample-badge">무료 샘플 1</span>
+            <span class="en">Design 01 · Greenhouse Entrance</span>
+          </div>
+          <h3 id="s1-title">온실 입구<small>장미 덩굴이 감긴 온실 문과 물뿌리개, 화분들</small></h3>
+          <div class="sheet">
+            <a href="assets/sample-01-online-greenhouse.png" target="_blank" rel="noopener" title="원본 크기로 보기">
+              <img src="assets/sample-01-online-greenhouse.png" width="2880" height="3880" loading="eager" alt="무료 샘플 도안 1 — 장미 덩굴이 감긴 온실 입구와 물뿌리개, 꽃 화분들 선화">
+            </a>
+          </div>
+          <p class="sample-desc">표지와 이어지는 첫 번째 장면입니다. 온실 문과 창살, 화분, 물뿌리개가 큰 도형으로 담겨 있어 첫 장으로 색칠하기 좋습니다.</p>
+          <div class="sample-actions">
+            <button type="button" class="btn btn-primary" onclick="printSample(1)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              A4로 인쇄하기
+            </button>
+            <a class="btn btn-outline" href="assets/sample-01-online-greenhouse.png" download="In-the-Greenhouse_Free-Sample_01_Greenhouse-Entrance.png">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+              이미지 저장
+            </a>
+          </div>
+        </article>
+
+        <article class="sample-card" aria-labelledby="s2-title">
+          <div class="sample-top">
+            <span class="sample-badge">무료 샘플 2</span>
+            <span class="en">Design 50 · Sunroom with Lantern</span>
+          </div>
+          <h3 id="s2-title">아치 선룸의 오후<small>아치형 창과 매다는 랜턴, 쿠션 소파와 차 한 잔</small></h3>
+          <div class="sheet">
+            <a href="assets/sample-50-sunroom.png" target="_blank" rel="noopener" title="원본 크기로 보기">
+              <img src="assets/sample-50-sunroom.png" width="2880" height="3880" loading="lazy" alt="무료 샘플 도안 50 — 아치형 창과 랜턴, 쿠션 소파, 화분이 있는 선룸 선화">
+            </a>
+          </div>
+          <p class="sample-desc">책 뒤편에 나오는 장면입니다. 둥근 아치 창과 랜턴, 소파 쿠션과 찻잔이 조용한 오후의 분위기를 담았습니다.</p>
+          <div class="sample-actions">
+            <button type="button" class="btn btn-primary" onclick="printSample(50)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              A4로 인쇄하기
+            </button>
+            <a class="btn btn-outline" href="assets/sample-50-sunroom.png" download="In-the-Greenhouse_Free-Sample_50_Sunroom-with-Lantern.png">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+              이미지 저장
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <div class="pdf-band">
+        <div>
+          <h3>두 장을 한 번에 — 무료 샘플 PDF (2장)</h3>
+          <p>실제 책과 같은 8.5×11인치 판형의 PDF입니다. 저장해 두고 원할 때 인쇄해 색칠해 보세요.</p>
+        </div>
+        <a class="btn" href="assets/in-the-greenhouse-free-sample.pdf" download>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+          무료 샘플 PDF 내려받기
+        </a>
+      </div>
+      <p class="print-tip">💡 인쇄 버튼을 누르면 도안만 A4 세로 방향에 깔끔하게 인쇄됩니다. 이미지 저장 버튼은 고화질 원본(2880×3880)을 저장합니다.</p>
+    </div>
+  </section>
+
+  <section class="buy" id="buy" aria-labelledby="buy-title">
+    <div class="wrap">
+      <div class="buy-box">
+        <div>
+          <p class="kicker">The full book</p>
+          <h2 id="buy-title">마음에 드셨나요? 52장면 전체가 궁금하다면</h2>
+          <p>무료 샘플 두 장을 포함해, 온실 문 앞에서 시작해 등불이 켜진 밤의 온실까지 52개의 큰 그림이 한 장에 하나씩 담겨 있습니다. Amazon US 페이퍼백으로 바로 만나보실 수 있습니다.</p>
+          <ul class="spec">
+            <li>제목: In the Greenhouse: Large Print Coloring Book for Seniors</li>
+            <li>판형: 8.5 × 11 in (216 × 279 mm) · 108쪽</li>
+            <li>도안: 52종 · 한 장에 그림 하나 · 단면 인쇄</li>
+            <li>출판: Mellow Leaf Press · The Quiet Series, Book 2</li>
+          </ul>
+          <div class="buy-cta">
+            <a class="btn btn-terracotta" href="https://www.amazon.com/dp/B0HWPRT2RZ" target="_blank" rel="noopener">
+              Amazon US에서 종이책 보기
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+            <p class="price">Amazon US 페이퍼백 <b>$9.99</b></p>
+          </div>
+        </div>
+        <div class="cover-frame" style="max-width:260px">
+          <img src="assets/cover.jpg" width="900" height="1174" loading="lazy" alt="In the Greenhouse 표지">
+        </div>
+      </div>
+      <p class="amazon-note">Amazon 가격·배송은 Amazon US 사정에 따라 달라질 수 있습니다. 종이책 링크: https://www.amazon.com/dp/B0HWPRT2RZ</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="brand">Mellow Leaf Press</p>
+    <p>In the Greenhouse: Large Print Coloring Book for Seniors — The Quiet Series, Book 2</p>
+    <p class="fine">이 페이지는 책을 구매하기 전에 도안을 미리 확인하실 수 있도록 출판사가 제공하는 무료 샘플·소개 페이지입니다. © 2026 Mellow Leaf Press. All rights reserved.</p>
+  </div>
+</footer>
+
+<div id="printArea" aria-hidden="true"><img id="printImage" alt=""></div>
+
+<script>
+  (function () {
+    var SAMPLES = {
+      1: { src: 'assets/sample-01-online-greenhouse.png', alt: 'In the Greenhouse 무료 샘플 도안 1 — 온실 입구' },
+      50: { src: 'assets/sample-50-sunroom.png', alt: 'In the Greenhouse 무료 샘플 도안 50 — 아치 선룸의 오후' }
+    };
+    var printImage = document.getElementById('printImage');
+    var printing = false;
+
+    function startPrint() {
+      if (printing) return;
+      printing = true;
+      document.body.classList.add('printing');
+      try { window.print(); } finally { setTimeout(function () { printing = false; }, 800); }
+    }
+    window.printSample = function (n) {
+      var s = SAMPLES[n];
+      if (!s) return;
+      if (printImage.getAttribute('src') === s.src && printImage.complete && printImage.naturalWidth > 0) {
+        startPrint();
+        return;
+      }
+      printImage.onload = function () { printImage.onload = null; startPrint(); };
+      printImage.onerror = function () { printImage.onerror = null; document.body.classList.remove('printing'); };
+      printImage.alt = s.alt;
+      printImage.src = s.src;
+    };
+    window.addEventListener('afterprint', function () {
+      document.body.classList.remove('printing');
+      printing = false;
+    });
+  })();
+</script>
+</body>
+</html>
